@@ -1,4 +1,28 @@
 ## Hi there 👋
+Hi, I'm Yimeng, a  third year mathematics undergraduate at the University of Warwick
+
+I'm interested in:
+- Data Science
+- Machine Learning
+- Mathematical Modelling
+- Numerical Computing
+
+## Featured Projects
+
+### Mathematical Contest in Modeling
+🏆 Honorable Mention — MCM 2025
+
+[View Project →]
+
+### QR Decomposition and Least Squares
+Research essay and numerical implementations.
+
+[View Project →]
+
+### University Programming Project
+...
+
+[View Project →]
 
 <!--
 **zo3oymmm/zo3oymmm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
